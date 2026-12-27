@@ -19,8 +19,6 @@ An ARM-based operating system built collaboratively with AI under human supervis
 A database migration tool designed for simplicity and reliability across environments. Schema versioning and migration execution in a single, dependency-free binary.
 
 ### [DNS Sync](https://github.com/cl8dep/dns-sync)
-[![CI](https://github.com/cl8dep/dns-sync/actions/workflows/ci.yml/badge.svg)](https://github.com/cl8dep/dns-sync/actions/workflows/ci.yml)
-[![Release](https://img.shields.io/github/v/release/cl8dep/dns-sync)](https://github.com/cl8dep/dns-sync/releases/latest)
 
 DNS as code. One binary. Define your DNS zones as YAML and sync them across providers — works like Terraform for DNS with `plan` and `apply` commands. No runtime, no dependencies.
 
