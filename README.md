@@ -28,7 +28,7 @@ DNS as code. One binary. Define your DNS zones as YAML and sync them across prov
 
 [![Anurag's github stats](https://github-readme-stats.vercel.app/api?username=cl8dep&show_icons=true&count_private=true)](https://github.com/anuraghazra/github-readme-stats)
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=cl8dep&layout=compact)](https://github.com/anuraghazra/github-readme-stats)
+[![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=cl8dep&layout=compact)]
 
 ## Links
 
