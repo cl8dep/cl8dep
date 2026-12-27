@@ -24,12 +24,6 @@ A database migration tool designed for simplicity and reliability across environ
 
 DNS as code. One binary. Define your DNS zones as YAML and sync them across providers — works like Terraform for DNS with `plan` and `apply` commands. No runtime, no dependencies.
 
-## Stats
-
-![Anurag's github stats](https://github-stats-extended.vercel.app/api?username=cl8dep&show_icons=true&count_private=true)
-
-![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=cl8dep&layout=compact)
-
 ## Links
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-cl8dep-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/cl8dep)
