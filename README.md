@@ -1,6 +1,6 @@
 # Hi, I'm Arael 👋
 
-Software Engineer based in Montevideo, Uruguay. I build cross-platform tools, DevOps automation, and the occasional operating system.
+Software Engineer based in Montevideo, Uruguay. I build cross-platform tools, DevOps automation.
 
 Currently at **[Heva Co.](https://github.com/Heva-Co)** — building developer tools and GitHub ecosystem integrations.
 
